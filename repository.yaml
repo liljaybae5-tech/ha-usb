@@ -17,4 +17,4 @@ arch:
 category: "Remote Access & Device Management"
 logo: "https://github.com/cryptedx/ha-usbip-client/blob/main/icon.png"
 documentation: "https://github.com/cryptedx/ha-usbip-client/blob/main/README.md"
-license: "MIT"
+
