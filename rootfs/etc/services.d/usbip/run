@@ -31,3 +31,16 @@ fi
 # Keep the service running
 bashio::log.info "Keeping service alive."
 exec sleep infinity
+log.info# Ignore common files
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+.env
+.DS_Store
+*.log
+*.swp
+*.bak
+
+# Ignore Docker-related files
+*.tar
